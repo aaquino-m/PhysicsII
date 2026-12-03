@@ -21,7 +21,7 @@ if (rl) rl.innerHTML = REFS.map((r, i) => `<p><b>[${i + 1}]</b> ${r.full}${r.url
 const $ = id => document.getElementById(id);
 const dots = $('dots');
 slides.forEach((s, i) => { const d = document.createElement('i'); if (s.classList.contains('backup')) d.classList.add('bk'); d.title = (i + 1) + '. ' + (s.dataset.title || ''); d.onclick = () => go(i); dots.appendChild(d); });
-const SPK = ['', 'Persona 1', 'Persona 2', 'Persona 3', 'Persona 4', 'Persona 5'];
+const SPK = ['', 'Adriana', 'Michelle', 'Sara', 'Gabriela', 'Carlos'];
 
 function go(i, push = true) {
   i = Math.max(0, Math.min(N - 1, i)); if (i === cur && inited.has(i)) return;
@@ -71,14 +71,14 @@ $('lightbox').onclick = () => $('lightbox').classList.remove('show');
 
 // Temporizador: total y por persona (objetivo 2:00 c/u, total 10:00)
 const timer = (() => {
-  const el = $('timer'); let on = false, t0 = 0, acc = 0, sp = 0, spStart = 0;
+  const el = $('timer'); let on = false, t0 = 0, acc = 0, sp = 0, spStart = 0, per = {};
   const fmt = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
   const now = () => acc + (on ? (performance.now() - t0) / 1000 : 0);
-  function draw() { const T = now(), ps = T - spStart; el.textContent = (on ? '' : '⏸ ') + fmt(T) + (sp ? ` · P${sp} ${fmt(ps)}` : '');
+  function draw() { const T = now(), ps = (per[sp] || 0) + T - spStart; el.textContent = (on ? '' : '⏸ ') + fmt(T) + (sp ? ` · ${SPK[sp]} ${fmt(ps)}` : '');
     el.classList.toggle('warn', ps > 105 && ps <= 125 || T > 540); el.classList.toggle('over', ps > 125 || T > 600); }
   setInterval(draw, 250); el.onclick = () => toggle();
   function toggle() { if (on) { acc = now(); on = false; } else { t0 = performance.now(); on = true; } draw(); }
-  return { toggle, reset() { on = false; acc = 0; spStart = 0; draw(); }, onSlide(s) { if (s && s !== sp) { sp = s; spStart = now(); } draw(); } };
+  return { toggle, reset() { on = false; acc = 0; spStart = 0; per = {}; draw(); }, onSlide(s) { if (s && s !== sp) { const T = now(); if (sp) per[sp] = (per[sp] || 0) + T - spStart; sp = s; spStart = T; } draw(); } };
 })();
 
 const start = parseInt(location.hash.slice(1)) - 1;

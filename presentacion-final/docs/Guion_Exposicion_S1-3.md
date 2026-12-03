@@ -8,46 +8,47 @@ lang: es
 
 | Diap. | Contenido | Lugar | Turno | Palabras | Tiempo |
 |---|---|---|---|---:|---:|
-| 1 | Portada y pregunta conductora | Lab. | [Expositor 1] | 60 | 0:30 |
-| 2 | Demanda y propuesta (N-1) | Lab. | [Expositor 1] | 75 | 0:45 |
-| 3 | Del país al embalse | Lab. | [Expositor 1] | 61 | 0:35 |
-| 4 | Relieve del entorno | Lab. | [Expositor 2] | 33 | 0:15 |
-| 5 | Planta conceptual: tres circuitos | Lab. | [Expositor 2] | 55 | 0:30 |
-| 6 | Viabilidad hídrica | Lab. | [Expositor 2] | 86 | 0:55 |
-| 7 | Ciclo Rankine (cerrado y abierto) | Lab. | [Expositor 3] | 65 | 0:40 |
-| 8 | Viabilidad termodinámica | Lab. | [Expositor 3] | 74 | 0:45 |
-| 11–12 | Prototipo y transferencia del método | Lab. | [Expositor 3] | 51 | 0:25 |
-| 9 | Viabilidad sísmica: zona y fallas | Lab. | [Expositor 4] | 67 | 0:35 |
-| 10 | Historial sísmico y resonancia | Lab. | [Expositor 4] | 65 | 0:40 |
-| 13 | Veredicto final | Lab. | [Expositor 4] | 71 | 0:35 |
+| 1 | Portada y pregunta conductora | Lab. | [Adriana] | 60 | 0:30 |
+| 2 | Demanda y propuesta (N-1) | Lab. | [Adriana] | 75 | 0:45 |
+| 3 | Del país al embalse | Lab. | [Adriana] | 61 | 0:35 |
+| 4 | Relieve del entorno | Lab. | [Michelle] | 33 | 0:15 |
+| 5 | Planta conceptual: tres circuitos | Lab. | [Michelle] | 55 | 0:30 |
+| 6 | Viabilidad hídrica | Lab. | [Michelle] | 86 | 0:55 |
+| 7 | Ciclo Rankine (cerrado y abierto) | Lab. | [Sara] | 65 | 0:40 |
+| 8 | Viabilidad termodinámica | Lab. | [Sara] | 74 | 0:45 |
+| 9–10 | Prototipo y transferencia del método | Lab. | [Sara] | 51 | 0:25 |
+| 11 | Viabilidad sísmica: zona y fallas | Lab. | [Gabriela] | 67 | 0:35 |
+| 12 | Historial sísmico y resonancia | Lab. | [Gabriela] | 65 | 0:40 |
+| 13 | Veredicto final | Lab. | [Gabriela] | 71 | 0:35 |
+| 14 | Referencias (solo si preguntan por una fuente) | Lab. | [Gabriela] | 0 | 0:00 |
 | | **Subtotal en el laboratorio** | | | **763** | **7:10** |
 | C1–C4 | Demostración del ciclo Rankine | Afuera | [Carlos] | 186 | 1:35 + 0:30 de espera |
 | | **Total (laboratorio + demostración)** | | | **949** | **9:15** |
+| A–B | Anexos: ciclo abierto frente a cerrado, y seguridad del prototipo (solo si preguntan) | Preguntas | [Carlos] | 0 | 0:00 |
 
 | Integrante | Lugar | Palabras | Tiempo |
 |---|---|---:|---:|
-| [Expositor 1] | Lab. | 196 | 1:50 |
-| [Expositor 2] | Lab. | 174 | 1:40 |
-| [Expositor 3] | Lab. | 190 | 1:50 |
-| [Expositor 4] | Lab. | 203 | 1:50 |
+| [Adriana] | Lab. | 196 | 1:50 |
+| [Michelle] | Lab. | 174 | 1:40 |
+| [Sara] | Lab. | 190 | 1:50 |
+| [Gabriela] | Lab. | 203 | 1:50 |
 | [Carlos] | Afuera | 186 | 2:05 |
 
 **Cómo se calcularon los tiempos.** El tiempo se estimó a 120 palabras por minuto, contando cada cifra como 2.5 palabras porque los números toman más tiempo al decirlos. La espera del vapor en la demostración se suma aparte.
 
 **Supuesto de orden:** primero exponen los 4 integrantes en el laboratorio y luego el panel sale con Carlos a la demostración. El total queda por debajo de 10 minutos aunque el panel cuente las dos partes juntas.
 
-**Puntos de control (tecla T):** Expositor 1 termina ≈ 1:50; Expositor 2 termina ≈ 3:30; Expositor 3 termina ≈ 5:20; Expositor 4 termina ≈ 7:10; Carlos termina ≈ 9:15.
+**Puntos de control (tecla T):** Adriana termina ≈ 1:50; Michelle termina ≈ 3:30; Sara termina ≈ 5:20; Gabriela termina ≈ 7:10; Carlos termina ≈ 9:15.
 
 **Coordinación con Carlos:**
-- Mientras el Expositor 4 dice el veredicto, Carlos ya está afuera con el generador PASCO calentando y la turbina lista. Así el panel no espera a que suba el vapor.
-- Un integrante acompaña al panel y lleva la laptop con la diapositiva 12 abierta, para anotar el voltaje en el registro en vivo.
-- Los nombres van como [Expositor 1] … [Expositor 4] y [Carlos]; reemplácenlos al ensayar.
+- Mientras Gabriela dice el veredicto, Carlos ya está afuera con el generador PASCO calentando y la turbina lista. Así el panel no espera a que suba el vapor.
+- Un integrante acompaña al panel y lleva la laptop con la diapositiva 10 abierta, para anotar el voltaje en el registro en vivo.
 
 # 2. Guion de exposición en el laboratorio (4 integrantes)
 
 ## Bloque I · Contexto y pregunta conductora
 
-### [Diapositiva 1: Portada] — 0:30 — [Expositor 1]
+### [Diapositiva 1: Portada] — 0:30 — [Adriana]
 
 > Buenos días, somos el equipo S1-3. Nuestra pregunta conductora: ¿es viable una central nuclear de 30 megavatios en Usulután Norte, por sus condiciones hídricas, térmicas y sísmicas? [Señalar la leyenda de colores] Cada dato lleva un color que indica si es confirmado, calculado, supuesto o pendiente. No copiamos otra planta: aplicamos el método a este municipio. Al final, nuestro compañero Carlos demostrará el prototipo afuera.
 
@@ -55,7 +56,7 @@ lang: es
 
 - Los 30 MW son la propuesta del equipo. No hace falta citar nada más en esta diapositiva.
 
-### [Diapositiva 2: ¿Cuánta potencia necesita Usulután Norte?] — 0:45 — [Expositor 1]
+### [Diapositiva 2: ¿Cuánta potencia necesita Usulután Norte?] — 0:45 — [Adriana]
 
 > [Señalar la ecuación] Repartimos la demanda nacional según la población: 108 523 habitantes, según el Censo 2024 del BCR. Con el máximo de abril, 1 242 megavatios según la UT, calculamos 22.36 para el municipio. [Señalar las barras] Propusimos cuatro unidades de 7.5. Con una fuera de servicio, criterio N-1, alcanzan por solo 0.14. Con el máximo de agosto, 1 301 megavatios según la UT en prensa, faltarían 0.91: por eso recomendamos cinco unidades. El reparto por población es un supuesto.
 
@@ -67,7 +68,7 @@ lang: es
 - 1 301 MW (20 de agosto de 2026): dato de la UT reportado por El Diario de Hoy [4]. Digan «según datos de la UT publicados en prensa».
 - 22.36, 23.41, 22.5, +0.14 y −0.91 MW: cálculos propios. Proporcionalidad por población: supuesto.
 
-### [Diapositiva 3: Del país al embalse] — 0:35 — [Expositor 1]
+### [Diapositiva 3: Del país al embalse] — 0:35 — [Adriana]
 
 > [Clic en País → Departamento → Usulután Norte → Embalse] El agua vendría del Embalse 15 de Septiembre, sobre el Lempa, en Estanzuelas, según la CEL, a unos 47 metros de altitud, dato de la UT en prensa, y con una subestación junto a la presa, según OpenStreetMap. [Señalar el círculo violeta] Es una zona de estudio, no un sitio aprobado, y el caudal de 50 metros cúbicos por segundo es un supuesto de diseño.
 
@@ -80,7 +81,7 @@ lang: es
 
 ## Bloque II · Viabilidad hídrica
 
-### [Diapositiva 4: El terreno alrededor del embalse] — 0:15 — [Expositor 2]
+### [Diapositiva 4: El terreno alrededor del embalse] — 0:15 — [Michelle]
 
 > [Girar el modelo 3D] Este es el relieve real, exagerado tres veces. A favor: agua, subestación y vías. En contra: [Señalar la línea roja] la falla de Berlín, de la base GEM, pasa cerca de la presa, y hay poblaciones cercanas.
 
@@ -88,9 +89,9 @@ lang: es
 
 - Relieve: AWS Terrain Tiles [24]. Capas: OpenStreetMap [23]. Fallas: GEM [15].
 - Pendientes en pantalla (no se leen): geotecnia, uso del suelo, zona de exclusión, rutas de evacuación y estudio de la red eléctrica.
-- No den aquí la distancia exacta a la falla: la presenta el Integrante 4 en la diapositiva 9.
+- No den aquí la distancia exacta a la falla: la presenta Gabriela en la diapositiva 11.
 
-### [Diapositiva 5: Cómo funciona la central: tres circuitos de agua] — 0:30 — [Expositor 2]
+### [Diapositiva 5: Cómo funciona la central: tres circuitos de agua] — 0:30 — [Michelle]
 
 > [Activar «Corte de contención»] Esta es una unidad conceptual de agua a presión, con tres circuitos que no se mezclan. [Señalar el circuito rojo] En el primario, el reactor calienta agua: calculamos unos 90 gramos de uranio 235 fisionados al día, con la energía por fisión de Young y Freedman. [Señalar el blanco] El secundario es el ciclo Rankine. [Señalar el celeste] Y el tercero, el enfriamiento con torre.
 
@@ -102,7 +103,7 @@ lang: es
 - 2.68 × 10¹⁸ fisiones/s, ≈ 90 g/día y 3.07 mm/m (de 29 a 285 °C, por eso las tuberías llevan juntas de expansión): cálculos propios. Los 90 g son masa fisionada, no el consumo total de combustible.
 - 285 °C: supuesto. 29 °C: temperatura del embalse supuesta.
 
-### [Diapositiva 6: ¿Alcanza el agua del embalse?] — 0:55 — [Expositor 2]
+### [Diapositiva 6: ¿Alcanza el agua del embalse?] — 0:55 — [Michelle]
 
 > Con una eficiencia supuesta de 35 %, calculamos 55.71 megavatios de calor por rechazar. [Señalar las ecuaciones] Con el Çengel y el límite de 5 grados del Decreto 40, artículo 19, el paso único pediría 2.67 metros cúbicos por segundo y unos 863 kilovatios hidráulicos de bombeo. Con los 50 supuestos, el embalse subiría 0.27 grados, el 5.33 % del límite. Pero con el embalse a 29 grados, supuesto, solo hay 1 grado de margen hasta el tope de 30. [Señalar las barras] Por eso usamos torre: repone unos 0.03 metros cúbicos por segundo.
 
@@ -118,7 +119,7 @@ lang: es
 
 ## Bloque III · Viabilidad termodinámica y transferencia del método
 
-### [Diapositiva 7: El ciclo Rankine: de calor a trabajo] — 0:40 — [Expositor 3]
+### [Diapositiva 7: El ciclo Rankine: de calor a trabajo] — 0:40 — [Sara]
 
 > [Tocar cada tramo del diagrama] Según el Çengel: de 1 a 2, la bomba comprime el líquido; de 2 a 3, se agrega calor a presión constante; de 3 a 4, la turbina expande el vapor; y de 4 a 1, el condensador lo licúa. [Clic en «Prototipo (abierto)»] El prototipo que Carlos mostrará es abierto: el vapor sale a la atmósfera, sin retorno. El agua de enfriamiento de la central es otro circuito.
 
@@ -127,7 +128,7 @@ lang: es
 - Procesos y ecuaciones del ciclo: Çengel y Boles [5].
 - El diagrama P-v es **cualitativo**: no trae valores de presión. La presión de operación del prototipo no está validada.
 
-### [Diapositiva 8: ¿Es físicamente posible el 35 % de eficiencia?] — 0:45 — [Expositor 3]
+### [Diapositiva 8: ¿Es físicamente posible el 35 % de eficiencia?] — 0:45 — [Sara]
 
 > Con fuente a 285 grados y condensación a 40, supuestos, Carnot da 43.9 %, según Young y Freedman. [Señalar la barra] Nuestro 35 % queda por debajo: no viola la segunda ley. A 47 metros calculamos 100.79 kilopascales y ebullición a 99.85 grados. Con aire supuesto de 35 grados y 61 % de humedad, Stull da 28.7 de bulbo húmedo, y la torre entrega agua a 32.7. Y el acero se alarga 3.07 milímetros por metro: lleva juntas de expansión.
 
@@ -143,9 +144,9 @@ lang: es
 - Clima de marzo (28.7 °C, 55 % HR, bulbo húmedo medio de 23.3 °C): NASA POWER [10]. **No confirma** los 35 °C y 61 %; solo muestra que ese punto es conservador.
 - Dilatación del acero, 3.07 mm/m: ΔL = αL₀ΔT con α = 12 × 10⁻⁶ K⁻¹, de 29 a 285 °C (Young y Freedman [12]). Es cálculo propio.
 
-### [Diapositiva 11–12: Prototipo y qué se transfiere (puente hacia Carlos)] — 0:25 — [Expositor 3]
+### [Diapositiva 9–10: Prototipo y qué se transfiere (puente hacia Carlos)] — 0:25 — [Sara]
 
-> [Mostrar las diapositivas 11 y 12] Nuestra turbina Tesla usa discos lisos: el vapor gira en espiral y, por viscosidad, los arrastra. La potencia eléctrica es voltaje por corriente, y muchas RPM sin torque dan poca potencia. Del prototipo se transfieren el método y las ecuaciones de energía y de Carnot, no sus cifras, que no escalan.
+> [Mostrar las diapositivas 9 y 10] Nuestra turbina Tesla usa discos lisos: el vapor gira en espiral y, por viscosidad, los arrastra. La potencia eléctrica es voltaje por corriente, y muchas RPM sin torque dan poca potencia. Del prototipo se transfieren el método y las ecuaciones de energía y de Carnot, no sus cifras, que no escalan.
 
 **Recordatorio de fuentes**
 
@@ -155,7 +156,7 @@ lang: es
 
 ## Bloque IV · Viabilidad sísmica y veredicto
 
-### [Diapositiva 9: Zona I y una falla activa a pocos kilómetros] — 0:35 — [Expositor 4]
+### [Diapositiva 11: Zona I y una falla activa a pocos kilómetros] — 0:35 — [Gabriela]
 
 > [Señalar la línea punteada] Según la Norma Técnica para Diseño por Sismo, el sitio está en Zona I, con A de 0.40. [Señalar la tabla] Según GEM, la falla de Berlín está a 5.6 kilómetros de la presa y a 14.7 del centro del embalse. El OIEA pide estudiar fallas capaces en al menos 5 kilómetros del sitio. Como la ubicación no está definida, esto no descarta ni aprueba el sitio: obliga a estudiarlo.
 
@@ -168,7 +169,7 @@ lang: es
 - San Vicente (26.4 km) y San Miguel (34.6 km): están en la tabla. Se señalan, no hace falta leerlos.
 - Radio de 5 km: OIEA, SSG-9 Rev. 1, §3.28 [14].
 
-### [Diapositiva 10: La zona ya ha temblado fuerte] — 0:40 — [Expositor 4]
+### [Diapositiva 12: La zona ya ha temblado fuerte] — 0:40 — [Gabriela]
 
 > [Señalar la tabla] Según el SNET, en 1936 un sismo de 6.1 dejó entre 100 y 200 muertos; en 1951 hubo dos choques, de 6.0 y 6.2; y en 1985, un enjambre en Berlín. En 2001 se registraron 0.46 g en Berlín, según Bommer. [Mover los deslizadores] Si el sismo vibra cerca de la frecuencia natural, f cero, el movimiento se amplifica: es la resonancia. Conclusión sísmica: no apto por ahora.
 
@@ -182,7 +183,7 @@ lang: es
 - Resonancia, f₀ = (1/2π)√(k/m), con ζ = 5 %: OpenStax University Physics [21]. El simulador es **didáctico**: no es un análisis de la central.
 - Estudio probabilista (PSHA): OIEA, SSG-9 Rev. 1 [14].
 
-### [Diapositiva 13: Veredicto] — 0:35 — [Expositor 4]
+### [Diapositiva 13: Veredicto] — 0:35 — [Gabriela]
 
 > [Señalar los tres pilares] Aplicado a Usulután Norte: lo hídrico es apto, con poco margen térmico; lo termodinámico es apto, por debajo de Carnot; y lo sísmico no es apto por ahora, por la Zona I y la falla de Berlín. [Pausa] Veredicto: con la evidencia actual, la central no es viable. Podría serlo de forma condicionada si los estudios sísmicos descartan una falla capaz, y con cinco unidades. Ahora Carlos les mostrará el prototipo afuera.
 
@@ -198,13 +199,17 @@ lang: es
   - **Termodinámico:** diseño específico del reactor y del ciclo.
   - **Sísmico:** falla capaz, PSHA, respuesta local y evaluación sísmica de la presa.
 
-### [Diapositiva 14 y anexos A–B] — 0:00 — [Expositor 4]
+### [Diapositiva 14: Referencias] — 0:00 — [Gabriela]
 
-> [No se leen. Al terminar, quedarse en la diapositiva 13. Abrir la 14 (referencias) solo si preguntan por una fuente, el Anexo A si preguntan por el ciclo abierto frente al cerrado y el Anexo B si preguntan por la seguridad del prototipo.]
+> [No se lee. Al terminar, quedarse en la diapositiva 13. Abrir la 14 solo si el panel pregunta por una fuente.]
+
+### [Anexos A–B: ciclo abierto frente a cerrado, y seguridad del prototipo] — 0:00 — [Carlos]
+
+> [No se leen durante la exposición. En la ronda de preguntas, Carlos los usa si preguntan por el ciclo abierto frente al cerrado (Anexo A) o por la seguridad y los límites del prototipo (Anexo B). Van con las respuestas 18 a 20.]
 
 # 3. Guion de demostración en vivo del ciclo Rankine (Carlos, afuera)
 
-Tiempo objetivo: **1:35** de habla, más unos 30 s de espera mientras sube el vapor (total ≈ 2:05). Carlos no usa diapositivas. Si el panel lo pide, alguien puede abrir la diapositiva 12 en una laptop para anotar el voltaje en el registro en vivo.
+Tiempo objetivo: **1:35** de habla, más unos 30 s de espera mientras sube el vapor (total ≈ 2:05). Carlos no usa diapositivas. Si el panel lo pide, alguien puede abrir la diapositiva 10 en una laptop para anotar el voltaje en el registro en vivo.
 
 ### [C1. Presentación del montaje] — [Carlos]
 
@@ -309,7 +314,7 @@ Para la evaluación usamos el generador de vapor PASCO, como piden las indicacio
 **19. La turbina gira muy rápido, ¿por qué el voltaje es bajo? (respuesta de Carlos)**
 Porque la potencia depende del torque y de la carga, no solo de las RPM. Una turbina Tesla pequeña da poco torque, y las fugas entre los discos y la fricción lo reducen más. Además, si el dínamo es sin escobillas entrega corriente alterna y hay que medir en el modo correcto.
 
-**20. ¿Qué es transferible del prototipo a una central?**
+**20. ¿Qué es transferible del prototipo a una central? (respuesta de Carlos)**
 El método: el mismo ciclo, el mismo balance de energía, Carnot y los criterios de sellado y dilatación. Las cifras no se transfieren: el voltaje, la eficiencia y los materiales del prototipo no escalan. Además, el prototipo es abierto y la central es cerrada.
 
 **21. ¿Qué haría falta para pasar de «no viable» a «viable condicionada»?**
@@ -337,8 +342,8 @@ No. Son potencia hidráulica, P = ρgQH con 2.67 m³/s y H = 33 m, en el escenar
   - «supuesto de diseño»: 50 m³/s, 29 °C, 35 %, 285 °C, 40 °C y 35 °C / 61 % de HR;
   - «datos de la UT publicados en prensa»: 47 msnm y 1 301 MW.
 - **Frases puente:**
-  - De E1 a E2: «Ya sabemos dónde; ahora, cómo funcionaría».
-  - De E2 a E3: «Ese calor sale de un ciclo Rankine».
-  - De E3 a E4: «Lo físico funciona; falta lo sísmico».
-  - De E4 a Carlos: «Ahora Carlos les mostrará el prototipo afuera».
+  - De Adriana a Michelle: «Ya sabemos dónde; ahora, cómo funcionaría».
+  - De Michelle a Sara: «Ese calor sale de un ciclo Rankine».
+  - De Sara a Gabriela: «Lo físico funciona; falta lo sísmico».
+  - De Gabriela a Carlos: «Ahora Carlos les mostrará el prototipo afuera».
 - **Si falla la computadora:** los modelos 3D no son indispensables. Digan el dato de la diapositiva y avancen.
