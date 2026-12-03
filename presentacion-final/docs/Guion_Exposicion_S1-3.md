@@ -8,28 +8,28 @@ lang: es
 
 | Diap. | Contenido | Lugar | Turno | Palabras | Tiempo |
 |---|---|---|---|---:|---:|
-| 1 | Portada y pregunta conductora | Laboratorio | [Expositor 1] | 60 | 0:30 |
-| 2 | Demanda y propuesta (N-1) | Laboratorio | [Expositor 1] | 75 | 0:45 |
-| 3 | Del país al embalse | Laboratorio | [Expositor 1] | 61 | 0:35 |
-| 4 | Relieve del entorno | Laboratorio | [Expositor 2] | 33 | 0:15 |
-| 5 | Planta conceptual: tres circuitos | Laboratorio | [Expositor 2] | 55 | 0:30 |
-| 6 | Viabilidad hídrica | Laboratorio | [Expositor 2] | 86 | 0:55 |
-| 7 | Ciclo Rankine (cerrado y abierto) | Laboratorio | [Expositor 3] | 65 | 0:40 |
-| 8 | Viabilidad termodinámica | Laboratorio | [Expositor 3] | 74 | 0:45 |
-| 11–12 | Prototipo y transferencia del método | Laboratorio | [Expositor 3] | 51 | 0:25 |
-| 9 | Viabilidad sísmica: zona y fallas | Laboratorio | [Expositor 4] | 67 | 0:35 |
-| 10 | Historial sísmico y resonancia | Laboratorio | [Expositor 4] | 65 | 0:40 |
-| 13 | Veredicto final | Laboratorio | [Expositor 4] | 71 | 0:35 |
+| 1 | Portada y pregunta conductora | Lab. | [Expositor 1] | 60 | 0:30 |
+| 2 | Demanda y propuesta (N-1) | Lab. | [Expositor 1] | 75 | 0:45 |
+| 3 | Del país al embalse | Lab. | [Expositor 1] | 61 | 0:35 |
+| 4 | Relieve del entorno | Lab. | [Expositor 2] | 33 | 0:15 |
+| 5 | Planta conceptual: tres circuitos | Lab. | [Expositor 2] | 55 | 0:30 |
+| 6 | Viabilidad hídrica | Lab. | [Expositor 2] | 86 | 0:55 |
+| 7 | Ciclo Rankine (cerrado y abierto) | Lab. | [Expositor 3] | 65 | 0:40 |
+| 8 | Viabilidad termodinámica | Lab. | [Expositor 3] | 74 | 0:45 |
+| 11–12 | Prototipo y transferencia del método | Lab. | [Expositor 3] | 51 | 0:25 |
+| 9 | Viabilidad sísmica: zona y fallas | Lab. | [Expositor 4] | 67 | 0:35 |
+| 10 | Historial sísmico y resonancia | Lab. | [Expositor 4] | 65 | 0:40 |
+| 13 | Veredicto final | Lab. | [Expositor 4] | 71 | 0:35 |
 | | **Subtotal en el laboratorio** | | | **763** | **7:10** |
 | C1–C4 | Demostración del ciclo Rankine | Afuera | [Carlos] | 186 | 1:35 + 0:30 de espera |
 | | **Total (laboratorio + demostración)** | | | **949** | **9:15** |
 
 | Integrante | Lugar | Palabras | Tiempo |
 |---|---|---:|---:|
-| [Expositor 1] | Laboratorio | 196 | 1:50 |
-| [Expositor 2] | Laboratorio | 174 | 1:40 |
-| [Expositor 3] | Laboratorio | 190 | 1:50 |
-| [Expositor 4] | Laboratorio | 203 | 1:50 |
+| [Expositor 1] | Lab. | 196 | 1:50 |
+| [Expositor 2] | Lab. | 174 | 1:40 |
+| [Expositor 3] | Lab. | 190 | 1:50 |
+| [Expositor 4] | Lab. | 203 | 1:50 |
 | [Carlos] | Afuera | 186 | 2:05 |
 
 **Cómo se calcularon los tiempos.** El tiempo se estimó a 120 palabras por minuto, contando cada cifra como 2.5 palabras porque los números toman más tiempo al decirlos. La espera del vapor en la demostración se suma aparte.
@@ -237,7 +237,7 @@ Tiempo objetivo: **1:35** de habla, más unos 30 s de espera mientras sube el va
 | Síntoma | Causa probable | Mejora concreta |
 |---|---|---|
 | El eje gira rápido, pero el voltaje es bajo | Poco torque o no hay carga; el dínamo trabaja casi en vacío | Acoplar un dínamo de mayor constante de voltaje o una relación de transmisión |
-| El voltaje oscila o marca casi 0 en V⎓ | El dínamo podría ser sin escobillas y entregar CA | Medir en V~ o rectificar con un puente de diodos |
+| El voltaje oscila o marca casi 0 en modo CC | El dínamo podría ser sin escobillas y entregar CA | Medir en modo CA (V~) o rectificar con un puente de diodos |
 | La turbina gira lento | Fugas de vapor entre los discos y la carcasa, o mala separación entre discos | Sellar la carcasa y ajustar la holgura de los discos |
 | La turbina se frena con los segundos | Fricción en el eje o desalineación con el dínamo | Rodamientos, alineación y un acople flexible |
 | Sale poco vapor por la línea | Pérdidas de presión o condensación en la línea | Acortar y aislar la línea |
