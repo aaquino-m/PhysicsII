@@ -16,9 +16,9 @@ lang: es
 | 6 | Viabilidad hídrica | Lab. | [Michelle] | 86 | 0:55 |
 | 7 | Ciclo Rankine (cerrado y abierto) | Lab. | [Sara] | 65 | 0:40 |
 | 8 | Viabilidad termodinámica | Lab. | [Sara] | 74 | 0:45 |
-| 11–12 | Prototipo y transferencia del método | Lab. | [Sara] | 51 | 0:25 |
-| 9 | Viabilidad sísmica: zona y fallas | Lab. | [Gabriela] | 67 | 0:35 |
-| 10 | Historial sísmico y resonancia | Lab. | [Gabriela] | 65 | 0:40 |
+| 9–10 | Prototipo y transferencia del método | Lab. | [Sara] | 51 | 0:25 |
+| 11 | Viabilidad sísmica: zona y fallas | Lab. | [Gabriela] | 67 | 0:35 |
+| 12 | Historial sísmico y resonancia | Lab. | [Gabriela] | 65 | 0:40 |
 | 13 | Veredicto final | Lab. | [Gabriela] | 71 | 0:35 |
 | 14 | Referencias (solo si preguntan por una fuente) | Lab. | [Gabriela] | 0 | 0:00 |
 | | **Subtotal en el laboratorio** | | | **763** | **7:10** |
@@ -42,7 +42,7 @@ lang: es
 
 **Coordinación con Carlos:**
 - Mientras Gabriela dice el veredicto, Carlos ya está afuera con el generador PASCO calentando y la turbina lista. Así el panel no espera a que suba el vapor.
-- Un integrante acompaña al panel y lleva la laptop con la diapositiva 12 abierta, para anotar el voltaje en el registro en vivo.
+- Un integrante acompaña al panel y lleva la laptop con la diapositiva 10 abierta, para anotar el voltaje en el registro en vivo.
 
 # 2. Guion de exposición en el laboratorio (4 integrantes)
 
@@ -89,7 +89,7 @@ lang: es
 
 - Relieve: AWS Terrain Tiles [24]. Capas: OpenStreetMap [23]. Fallas: GEM [15].
 - Pendientes en pantalla (no se leen): geotecnia, uso del suelo, zona de exclusión, rutas de evacuación y estudio de la red eléctrica.
-- No den aquí la distancia exacta a la falla: la presenta el Integrante 4 en la diapositiva 9.
+- No den aquí la distancia exacta a la falla: la presenta Gabriela en la diapositiva 11.
 
 ### [Diapositiva 5: Cómo funciona la central: tres circuitos de agua] — 0:30 — [Michelle]
 
@@ -144,9 +144,9 @@ lang: es
 - Clima de marzo (28.7 °C, 55 % HR, bulbo húmedo medio de 23.3 °C): NASA POWER [10]. **No confirma** los 35 °C y 61 %; solo muestra que ese punto es conservador.
 - Dilatación del acero, 3.07 mm/m: ΔL = αL₀ΔT con α = 12 × 10⁻⁶ K⁻¹, de 29 a 285 °C (Young y Freedman [12]). Es cálculo propio.
 
-### [Diapositiva 11–12: Prototipo y qué se transfiere (puente hacia Carlos)] — 0:25 — [Sara]
+### [Diapositiva 9–10: Prototipo y qué se transfiere (puente hacia Carlos)] — 0:25 — [Sara]
 
-> [Mostrar las diapositivas 11 y 12] Nuestra turbina Tesla usa discos lisos: el vapor gira en espiral y, por viscosidad, los arrastra. La potencia eléctrica es voltaje por corriente, y muchas RPM sin torque dan poca potencia. Del prototipo se transfieren el método y las ecuaciones de energía y de Carnot, no sus cifras, que no escalan.
+> [Mostrar las diapositivas 9 y 10] Nuestra turbina Tesla usa discos lisos: el vapor gira en espiral y, por viscosidad, los arrastra. La potencia eléctrica es voltaje por corriente, y muchas RPM sin torque dan poca potencia. Del prototipo se transfieren el método y las ecuaciones de energía y de Carnot, no sus cifras, que no escalan.
 
 **Recordatorio de fuentes**
 
@@ -156,7 +156,7 @@ lang: es
 
 ## Bloque IV · Viabilidad sísmica y veredicto
 
-### [Diapositiva 9: Zona I y una falla activa a pocos kilómetros] — 0:35 — [Gabriela]
+### [Diapositiva 11: Zona I y una falla activa a pocos kilómetros] — 0:35 — [Gabriela]
 
 > [Señalar la línea punteada] Según la Norma Técnica para Diseño por Sismo, el sitio está en Zona I, con A de 0.40. [Señalar la tabla] Según GEM, la falla de Berlín está a 5.6 kilómetros de la presa y a 14.7 del centro del embalse. El OIEA pide estudiar fallas capaces en al menos 5 kilómetros del sitio. Como la ubicación no está definida, esto no descarta ni aprueba el sitio: obliga a estudiarlo.
 
@@ -169,7 +169,7 @@ lang: es
 - San Vicente (26.4 km) y San Miguel (34.6 km): están en la tabla. Se señalan, no hace falta leerlos.
 - Radio de 5 km: OIEA, SSG-9 Rev. 1, §3.28 [14].
 
-### [Diapositiva 10: La zona ya ha temblado fuerte] — 0:40 — [Gabriela]
+### [Diapositiva 12: La zona ya ha temblado fuerte] — 0:40 — [Gabriela]
 
 > [Señalar la tabla] Según el SNET, en 1936 un sismo de 6.1 dejó entre 100 y 200 muertos; en 1951 hubo dos choques, de 6.0 y 6.2; y en 1985, un enjambre en Berlín. En 2001 se registraron 0.46 g en Berlín, según Bommer. [Mover los deslizadores] Si el sismo vibra cerca de la frecuencia natural, f cero, el movimiento se amplifica: es la resonancia. Conclusión sísmica: no apto por ahora.
 
@@ -209,7 +209,7 @@ lang: es
 
 # 3. Guion de demostración en vivo del ciclo Rankine (Carlos, afuera)
 
-Tiempo objetivo: **1:35** de habla, más unos 30 s de espera mientras sube el vapor (total ≈ 2:05). Carlos no usa diapositivas. Si el panel lo pide, alguien puede abrir la diapositiva 12 en una laptop para anotar el voltaje en el registro en vivo.
+Tiempo objetivo: **1:35** de habla, más unos 30 s de espera mientras sube el vapor (total ≈ 2:05). Carlos no usa diapositivas. Si el panel lo pide, alguien puede abrir la diapositiva 10 en una laptop para anotar el voltaje en el registro en vivo.
 
 ### [C1. Presentación del montaje] — [Carlos]
 

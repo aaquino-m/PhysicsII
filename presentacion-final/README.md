@@ -12,7 +12,7 @@ Proyecto final de Física Aplicada II (Equipo S1-3): viabilidad hídrica, termod
 - F: pantalla completa · N: notas del orador · T: cronómetro (total y por persona) · R: reiniciar el cronómetro · ?: ayuda
 - En pantallas táctiles: deslizar fuera de los modelos 3D.
 - Modelos 3D: arrastrar para girar, rueda para acercar, clic en los equipos para ver su información.
-- Las mediciones del prototipo (diapositiva 12) se escriben en vivo y se guardan solo en ese navegador.
+- Las mediciones del prototipo (diapositiva 10) se escriben en vivo y se guardan solo en ese navegador.
 
 ## Estructura
 | Ruta | Contenido |

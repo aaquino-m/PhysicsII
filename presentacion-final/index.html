@@ -196,53 +196,6 @@
   </div>
 </section>
 
-<section class="slide" id="s-sismo" data-title="Amenaza sísmica" data-speaker="4" data-mod="seismic">
-  <div class="kicker">Acto III · Viabilidad sísmica <span class="who">Gabriela</span></div>
-  <h2>Zona I y una falla activa a pocos kilómetros</h2>
-  <p class="lead">Según el mapa de la NTDS, el sitio está en <b>Zona I (A = 0.40)</b>, la de mayor amenaza del país <span class="ref" data-r="13"></span>. Las fallas provienen de la base GEM <span class="ref" data-r="15"></span>.</p>
-  <div class="body cols-8-4">
-    <div class="scene interactive"><svg class="seismap" style="width:100%;height:100%;display:block"></svg><div class="hint">Línea punteada blanca: límite entre Zona I y Zona II de la NTDS. Círculos: epicentros históricos <span class="ref" data-r="18"></span>.</div></div>
-    <div class="stack">
-      <div class="card">
-        <h3>Distancia a fallas (km)</h3>
-        <table class="t"><thead><tr><th>Falla</th><th>Presa</th><th>Centro</th><th>mm/año</th></tr></thead><tbody class="fdist"></tbody></table>
-        <p class="note" style="margin-top:6px">Tasa de deslizamiento según GEM <span class="ref" data-r="15"></span>. El segmento de San Vicente registra al menos 7 rupturas superficiales en ≈ 8 000 años <span class="ref" data-r="16"></span>.</p>
-      </div>
-      <div class="card tight" style="border-color:#f53b3a66"><p style="margin:0;font-size:14.5px">El OIEA pide estudiar fallas capaces en un radio de al menos 5 km del sitio <span class="ref" data-r="14"></span>. La falla de Berlín está a <b>5.6 km de la presa</b>. La ubicación de la planta todavía no está definida, así que el dato no basta para descartar ni para aprobar el sitio.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="slide" id="s-historial" data-title="Historial y resonancia" data-speaker="4" data-mod="history">
-  <div class="kicker">Acto III · Viabilidad sísmica <span class="who">Gabriela</span></div>
-  <h2>La zona ya ha temblado fuerte</h2>
-  <div class="body cols-2" style="margin-top:12px">
-    <div class="card">
-      <table class="t">
-        <thead><tr><th>Año</th><th>Evento</th><th>Magnitud</th><th>Efecto</th></tr></thead>
-        <tr><td>1936</td><td>San Vicente – Berlín</td><td class="n">Ms 6.1</td><td>100–200 muertos <span class="ref" data-r="17"></span></td></tr>
-        <tr><td>1951</td><td>Jucuapa – Chinameca</td><td class="n">Ms 6.0 y 6.2</td><td>Dos choques en 5 minutos <span class="ref" data-r="17"></span></td></tr>
-        <tr><td>1985</td><td>Enjambre de Berlín</td><td class="n">mb 4.8</td><td>&gt; 5 000 sismos, intensidad VI <span class="ref" data-r="17"></span></td></tr>
-        <tr><td>2001</td><td>13 de enero (subducción)</td><td class="n">Mw 7.7</td><td>0.46 g en Berlín <span class="ref" data-r="19"></span></td></tr>
-        <tr><td>2001</td><td>13 de febrero (cortical)</td><td class="n">Mw 6.6</td><td>Profundidad ≈ 10 km <span class="ref" data-r="18"></span></td></tr>
-        <tr><td>2025–26</td><td>Enjambres Berlín, Mercedes Umaña</td><td class="n">M 2.9–3.6</td><td>Actividad reciente <span class="ref" data-r="20"></span></td></tr>
-      </table>
-      <p class="note" style="margin-top:10px">0.46 g registrados en Berlín en 2001 superan el coeficiente A = 0.40 de la norma convencional. Una central nuclear exige un estudio probabilista de amenaza sísmica (PSHA) del sitio <span class="ref" data-r="14"></span>.</p>
-    </div>
-    <div class="card interactive" style="display:flex;flex-direction:column">
-      <h3>¿Por qué importa la frecuencia? Resonancia <span class="ref" data-r="21"></span></h3>
-      <div class="eq sm" data-tex="\dfrac{X}{X_0} = \dfrac{1}{\sqrt{(1-r^2)^2 + (2\zeta r)^2}},\quad r = \dfrac{f}{f_n},\ \zeta = 5\,\%"></div>
-      <canvas class="res" style="width:100%;flex:1;min-height:180px"></canvas>
-      <div style="display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;font-size:13px">
-        <span>Frecuencia del sismo</span><input type="range" min="2" max="60" value="12" data-a="fg"><b class="res-fg"></b>
-        <span>Frecuencia de la estructura</span><input type="range" min="2" max="60" value="20" data-a="fn"><b class="res-fn"></b>
-      </div>
-      <p class="note" style="margin:6px 0 0">r = <b class="res-r"></b> · amplificación = <b class="res-a"></b>. Si el suelo vibra cerca de la frecuencia natural, la estructura amplifica el movimiento. Modelo didáctico, no un análisis de la central.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== ACTO IV · EXPERIMENTACIÓN ===================== -->
 <section class="slide" id="s-tesla" data-title="Prototipo: turbina Tesla" data-speaker="3" data-mod="tesla">
   <div class="kicker">Acto IV · Experimentación <span class="who">Sara</span></div>
   <h2>Nuestro prototipo: una turbina Tesla de vapor</h2>
@@ -307,6 +260,53 @@
   </div>
 </section>
 
+<section class="slide" id="s-sismo" data-title="Amenaza sísmica" data-speaker="4" data-mod="seismic">
+  <div class="kicker">Acto V · Viabilidad sísmica <span class="who">Gabriela</span></div>
+  <h2>Zona I y una falla activa a pocos kilómetros</h2>
+  <p class="lead">Según el mapa de la NTDS, el sitio está en <b>Zona I (A = 0.40)</b>, la de mayor amenaza del país <span class="ref" data-r="13"></span>. Las fallas provienen de la base GEM <span class="ref" data-r="15"></span>.</p>
+  <div class="body cols-8-4">
+    <div class="scene interactive"><svg class="seismap" style="width:100%;height:100%;display:block"></svg><div class="hint">Línea punteada blanca: límite entre Zona I y Zona II de la NTDS. Círculos: epicentros históricos <span class="ref" data-r="18"></span>.</div></div>
+    <div class="stack">
+      <div class="card">
+        <h3>Distancia a fallas (km)</h3>
+        <table class="t"><thead><tr><th>Falla</th><th>Presa</th><th>Centro</th><th>mm/año</th></tr></thead><tbody class="fdist"></tbody></table>
+        <p class="note" style="margin-top:6px">Tasa de deslizamiento según GEM <span class="ref" data-r="15"></span>. El segmento de San Vicente registra al menos 7 rupturas superficiales en ≈ 8 000 años <span class="ref" data-r="16"></span>.</p>
+      </div>
+      <div class="card tight" style="border-color:#f53b3a66"><p style="margin:0;font-size:14.5px">El OIEA pide estudiar fallas capaces en un radio de al menos 5 km del sitio <span class="ref" data-r="14"></span>. La falla de Berlín está a <b>5.6 km de la presa</b>. La ubicación de la planta todavía no está definida, así que el dato no basta para descartar ni para aprobar el sitio.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="s-historial" data-title="Historial y resonancia" data-speaker="4" data-mod="history">
+  <div class="kicker">Acto V · Viabilidad sísmica <span class="who">Gabriela</span></div>
+  <h2>La zona ya ha temblado fuerte</h2>
+  <div class="body cols-2" style="margin-top:12px">
+    <div class="card">
+      <table class="t">
+        <thead><tr><th>Año</th><th>Evento</th><th>Magnitud</th><th>Efecto</th></tr></thead>
+        <tr><td>1936</td><td>San Vicente – Berlín</td><td class="n">Ms 6.1</td><td>100–200 muertos <span class="ref" data-r="17"></span></td></tr>
+        <tr><td>1951</td><td>Jucuapa – Chinameca</td><td class="n">Ms 6.0 y 6.2</td><td>Dos choques en 5 minutos <span class="ref" data-r="17"></span></td></tr>
+        <tr><td>1985</td><td>Enjambre de Berlín</td><td class="n">mb 4.8</td><td>&gt; 5 000 sismos, intensidad VI <span class="ref" data-r="17"></span></td></tr>
+        <tr><td>2001</td><td>13 de enero (subducción)</td><td class="n">Mw 7.7</td><td>0.46 g en Berlín <span class="ref" data-r="19"></span></td></tr>
+        <tr><td>2001</td><td>13 de febrero (cortical)</td><td class="n">Mw 6.6</td><td>Profundidad ≈ 10 km <span class="ref" data-r="18"></span></td></tr>
+        <tr><td>2025–26</td><td>Enjambres Berlín, Mercedes Umaña</td><td class="n">M 2.9–3.6</td><td>Actividad reciente <span class="ref" data-r="20"></span></td></tr>
+      </table>
+      <p class="note" style="margin-top:10px">0.46 g registrados en Berlín en 2001 superan el coeficiente A = 0.40 de la norma convencional. Una central nuclear exige un estudio probabilista de amenaza sísmica (PSHA) del sitio <span class="ref" data-r="14"></span>.</p>
+    </div>
+    <div class="card interactive" style="display:flex;flex-direction:column">
+      <h3>¿Por qué importa la frecuencia? Resonancia <span class="ref" data-r="21"></span></h3>
+      <div class="eq sm" data-tex="\dfrac{X}{X_0} = \dfrac{1}{\sqrt{(1-r^2)^2 + (2\zeta r)^2}},\quad r = \dfrac{f}{f_n},\ \zeta = 5\,\%"></div>
+      <canvas class="res" style="width:100%;flex:1;min-height:180px"></canvas>
+      <div style="display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;font-size:13px">
+        <span>Frecuencia del sismo</span><input type="range" min="2" max="60" value="12" data-a="fg"><b class="res-fg"></b>
+        <span>Frecuencia de la estructura</span><input type="range" min="2" max="60" value="20" data-a="fn"><b class="res-fn"></b>
+      </div>
+      <p class="note" style="margin:6px 0 0">r = <b class="res-r"></b> · amplificación = <b class="res-a"></b>. Si el suelo vibra cerca de la frecuencia natural, la estructura amplifica el movimiento. Modelo didáctico, no un análisis de la central.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ACTO IV · EXPERIMENTACIÓN ===================== -->
 <section class="slide" id="s-veredicto" data-title="Veredicto" data-speaker="4" data-mod="verdict">
   <div class="kicker">Conclusión <span class="who">Gabriela</span></div>
   <h2>Veredicto</h2>
