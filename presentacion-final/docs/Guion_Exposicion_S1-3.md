@@ -20,9 +20,11 @@ lang: es
 | 9 | Viabilidad sísmica: zona y fallas | Lab. | [Gabriela] | 67 | 0:35 |
 | 10 | Historial sísmico y resonancia | Lab. | [Gabriela] | 65 | 0:40 |
 | 13 | Veredicto final | Lab. | [Gabriela] | 71 | 0:35 |
+| 14 | Referencias (solo si preguntan por una fuente) | Lab. | [Gabriela] | 0 | 0:00 |
 | | **Subtotal en el laboratorio** | | | **763** | **7:10** |
 | C1–C4 | Demostración del ciclo Rankine | Afuera | [Carlos] | 186 | 1:35 + 0:30 de espera |
 | | **Total (laboratorio + demostración)** | | | **949** | **9:15** |
+| A–B | Anexos: ciclo abierto frente a cerrado, y seguridad del prototipo (solo si preguntan) | Preguntas | [Carlos] | 0 | 0:00 |
 
 | Integrante | Lugar | Palabras | Tiempo |
 |---|---|---:|---:|
@@ -197,9 +199,13 @@ lang: es
   - **Termodinámico:** diseño específico del reactor y del ciclo.
   - **Sísmico:** falla capaz, PSHA, respuesta local y evaluación sísmica de la presa.
 
-### [Diapositiva 14 y anexos A–B] — 0:00 — [Gabriela]
+### [Diapositiva 14: Referencias] — 0:00 — [Gabriela]
 
-> [No se leen. Al terminar, quedarse en la diapositiva 13. Abrir la 14 (referencias) solo si preguntan por una fuente, el Anexo A si preguntan por el ciclo abierto frente al cerrado y el Anexo B si preguntan por la seguridad del prototipo.]
+> [No se lee. Al terminar, quedarse en la diapositiva 13. Abrir la 14 solo si el panel pregunta por una fuente.]
+
+### [Anexos A–B: ciclo abierto frente a cerrado, y seguridad del prototipo] — 0:00 — [Carlos]
+
+> [No se leen durante la exposición. En la ronda de preguntas, Carlos los usa si preguntan por el ciclo abierto frente al cerrado (Anexo A) o por la seguridad y los límites del prototipo (Anexo B). Van con las respuestas 18 a 20.]
 
 # 3. Guion de demostración en vivo del ciclo Rankine (Carlos, afuera)
 
@@ -308,7 +314,7 @@ Para la evaluación usamos el generador de vapor PASCO, como piden las indicacio
 **19. La turbina gira muy rápido, ¿por qué el voltaje es bajo? (respuesta de Carlos)**
 Porque la potencia depende del torque y de la carga, no solo de las RPM. Una turbina Tesla pequeña da poco torque, y las fugas entre los discos y la fricción lo reducen más. Además, si el dínamo es sin escobillas entrega corriente alterna y hay que medir en el modo correcto.
 
-**20. ¿Qué es transferible del prototipo a una central?**
+**20. ¿Qué es transferible del prototipo a una central? (respuesta de Carlos)**
 El método: el mismo ciclo, el mismo balance de energía, Carnot y los criterios de sellado y dilatación. Las cifras no se transfieren: el voltaje, la eficiencia y los materiales del prototipo no escalan. Además, el prototipo es abierto y la central es cerrada.
 
 **21. ¿Qué haría falta para pasar de «no viable» a «viable condicionada»?**
